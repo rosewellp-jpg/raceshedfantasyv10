@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Race Shed Fantasy V10</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-noise"></div>
+  <div class="top-stripe"></div>
+  <header class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">2026 NASCAR Fantasy League</div>
+      <h1>Race Shed Fantasy <span>V10</span></h1>
+      <p class="sub">Commissioner-controlled. Public, view-only. Race-night presentation built for the shed.</p>
+      <div class="hero-pills" id="heroPills"></div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="car-silhouette"></div>
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+      <div class="track-svg-wrap">
+        <svg viewBox="0 0 320 160" class="track-svg">
+          <path d="M55 80c0-28 26-48 105-48h15c77 0 105 20 105 48s-28 48-105 48h-15C81 128 55 108 55 80Z" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+          <path d="M85 80c0-18 18-28 76-28h13c58 0 76 10 76 28s-18 28-76 28h-13C103 108 85 98 85 80Z" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 8" opacity=".5"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="headline-bar">
+      <div class="headline-left">
+        <div class="tiny-label">Featured Race</div>
+        <div class="headline-race" id="featuredRaceName">LAS VEGAS</div>
+        <div class="headline-date" id="featuredRaceMeta"></div>
+      </div>
+      <div class="headline-right" id="statusBadge"></div>
+    </section>
+
+    <section class="top-grid">
+      <article class="card picks-card">
+        <div class="card-head">
+          <div>
+            <div class="tiny-label">Weekly picks</div>
+            <h2>Player picks at the green flag</h2>
+          </div>
+          <div class="race-picker-wrap">
+            <label for="racePicker">Race</label>
+            <select id="racePicker"></select>
+          </div>
+        </div>
+        <div id="picksSummary" class="picks-summary"></div>
+        <div id="picksBoard"></div>
+      </article>
+
+      <article class="card track-card">
+        <div class="card-head">
+          <div>
+            <div class="tiny-label">Track info</div>
+            <h2 id="trackTitle">Pennzoil 400 presented by Jiffy Lube</h2>
+          </div>
+          <div class="track-badge">LVMS</div>
+        </div>
+        <div class="track-grid" id="trackGrid"></div>
+        <div class="track-note" id="trackNote"></div>
+      </article>
+    </section>
+
+    <section class="stats-row" id="statsRow"></section>
+
+    <section class="mid-grid">
+      <article class="card standings-card">
+        <div class="card-head">
+          <div>
+            <div class="tiny-label">Season board</div>
+            <h2>Championship standings</h2>
+          </div>
+        </div>
+        <div class="podium" id="podium"></div>
+        <div id="standingsTable"></div>
+      </article>
+
+      <article class="card results-card">
+        <div class="card-head">
+          <div>
+            <div class="tiny-label">Latest scoring</div>
+            <h2 id="resultsTitle">Latest race results</h2>
+          </div>
+        </div>
+        <div id="resultsBoard"></div>
+      </article>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="card schedule-card">
+        <div class="card-head">
+          <div>
+            <div class="tiny-label">Season radar</div>
+            <h2>2026 race schedule</h2>
+          </div>
+        </div>
+        <div id="scheduleBoard"></div>
+      </article>
+
+      <article class="card notes-card">
+        <div class="card-head">
+          <div>
+            <div class="tiny-label">How to update</div>
+            <h2>Commissioner workflow</h2>
+          </div>
+        </div>
+        <ol class="workflow">
+          <li>Update the Excel commissioner workbook with weekly picks.</li>
+          <li>After the race, enter the finishing order and points.</li>
+          <li>Upload the refreshed <strong>league-data.js</strong> to GitHub.</li>
+          <li>Vercel redeploys and all players see the update.</li>
+        </ol>
+      </article>
+    </section>
+  </main>
+
+  <script src="league-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
